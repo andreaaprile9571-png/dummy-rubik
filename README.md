@@ -23,6 +23,7 @@ Con Node.js 22: `node --test`
 | `engine.js` | Modello del cubo, controlli e risolutore |
 | `lessons.js` | Testi delle lezioni |
 | `app.js` | Cubo 3D e interfaccia |
+| `icons/`, `manifest.webmanifest` | Logo e icona dell'app |
 | `test/engine.test.js` | Test del risolutore |
 
 Il cubo si tiene sempre con il centro giallo sopra e il verde davanti all'inizio. I progressi restano nel browser.

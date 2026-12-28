@@ -2,6 +2,12 @@
 <html lang="it"><head><meta charset="utf-8"><title>Dummy Rubik</title>
 <meta name="claude:search" content="App in italiano che insegna a risolvere il cubo di Rubik 3x3 con il metodo a strati per principianti. Dieci lezioni con un cubo 3D animato, un risolutore passo passo in cui si copiano i colori del proprio cubo, esercizi con suggerimenti e le formule da ricordare. Sfondo blu, pannello chiaro, frecce rosa. Rubik's cube tutorial, solver and trainer.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="icons/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Dummy Rubik">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#111a3d);--ink:light-dark(#0e1430,#f1f4ff);--soft:light-dark(#4b5474,#b3bde0);--stage:light-dark(#2f6bff,#1d46b8);--fill:light-dark(#e8eeff,#1f2c60);--line:light-dark(#c3cff2,#3a4a8c);--pink:#d4006a;--pinktext:light-dark(#c00060,#ff7db8);--head:56px}
@@ -16,7 +22,6 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.6;stroke
 svg.dummy{width:44px;height:44px;stroke-width:0}
 header{position:sticky;top:0;z-index:3;height:var(--head);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 max(16px,2vw);background:var(--bg)}
 #logo{display:flex;align-items:center;gap:8px;margin:0;font-weight:900;font-size:20px;white-space:nowrap}
-#logo svg{width:32px;height:32px}
 header nav{display:flex;gap:2px}
 header nav button{background:none;padding:8px 12px}
 header [aria-current]{background:var(--ink);color:var(--bg)}
@@ -65,13 +70,13 @@ p{margin:0 0 12px;max-width:62ch}
 .net button{padding:0;min-height:0;border-radius:9px}.net button:disabled{opacity:1}.net .no{background:#59617a}
 section{padding:16px 0;border-top:1px solid var(--line)}section div{display:flex;justify-content:space-between;align-items:center;gap:12px}section h2{margin:0}section .chips{margin:0}
 label{display:block;font-weight:500;margin:18px 0 6px}select{width:100%;min-height:48px;padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg)}
-@media(max-width:560px){body{--head:100px}header{flex-direction:column;justify-content:center;align-items:stretch;gap:2px}header nav{justify-content:space-between}header nav button{padding:8px 10px;font-size:16px}#logo svg{width:28px;height:28px}
+@media(max-width:560px){body{--head:100px}header{flex-direction:column;justify-content:center;align-items:stretch;gap:2px}header nav{justify-content:space-between}header nav button{padding:8px 10px;font-size:16px}#logo img{width:32px;height:32px}
  [data-tab=risolvi-edit] #stage{height:210px;min-height:0}[data-tab=risolvi-edit] .cap{min-height:24px;font-size:14px}.edit{gap:14px}.edit p{font-size:15px;line-height:1.35}.net{width:172px}.faces button{flex-direction:column;gap:2px}.pal button{flex-direction:column;gap:2px}}
 @media(min-width:561px) and (max-width:899px){[data-tab=risolvi-edit] #stage{height:270px;min-height:0}[data-tab=risolvi-edit] .cap{min-height:24px}}
 @media(max-width:560px) and (max-height:700px){#stage{min-height:290px}}
 @media(min-width:900px){main{display:grid;grid-template-columns:1.08fr 1fr}#stage{height:calc(100dvh - var(--head));max-height:none}#dock{padding-bottom:28px}article{padding-top:28px}.cap{font-size:20px}}
 </style></head><body>
-<header><p id="logo">Dummy Rubik</p><nav aria-label="Sezioni"><button data-a="tab" data-v="impara">Impara</button><button data-a="tab" data-v="risolvi">Risolvi</button><button data-a="tab" data-v="palestra">Allenati</button><button data-a="tab" data-v="formule">Formule</button></nav></header>
+<header><p id="logo"><img src="icons/logo.svg" alt="" width="36" height="36">Dummy Rubik</p><nav aria-label="Sezioni"><button data-a="tab" data-v="impara">Impara</button><button data-a="tab" data-v="risolvi">Risolvi</button><button data-a="tab" data-v="palestra">Allenati</button><button data-a="tab" data-v="formule">Formule</button></nav></header>
 <main><div id="stage"><canvas id="cube" role="img" aria-label="Cubo di Rubik in 3D"></canvas><button data-a="straight">Raddrizza</button><div id="dock"></div></div><div id="panel"></div></main>
 <script src="engine.js"></script><script src="lessons.js"></script><script src="app.js"></script>
 </body></html>

@@ -356,6 +356,5 @@ cv.addEventListener('pointermove', e => {
 cv.addEventListener('pointerup', () => { if (drag && !drag.mode && drag.i >= 0 && S.tab === 'risolvi' && !S.run) cell(drag.i); drag = null; });
 cv.addEventListener('pointercancel', () => { drag = null; });
 const ro = new ResizeObserver(() => draw()); ro.observe(cv);
-$('#logo').innerHTML = DUMMY + $('#logo').innerHTML;
 go(S.tab, false);
 }
